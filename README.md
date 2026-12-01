@@ -22,9 +22,9 @@
 
 ## 🚀 Overview
 
-**TypeGrid 1.0.8** is a minimalist, Notepad-speed note-taking and plain-text editor crafted for pure writing flow. It eliminates all friction between thought and page: no accounts, no sync delays, no cloud subscriptions, and zero heavy DOM overlays.
+**TypeGrid 1.0.8** is a minimalist, Notepad-speed note-taking and plain-text editor crafted for pure writing flow across Desktop and Android. It eliminates all friction between thought and page: no accounts, no sync delays, no cloud subscriptions, and zero heavy overlays.
 
-Version **1.0.8** introduces a full-width **Upper Navigation Bar**, a centered dark **Dynamic Island**, **Multi-Note Tabs & Side-by-Side Split View (`Ctrl+\`)**, **Always-on-Top Desktop Pin (`Alt+P`)**, **Windows Explorer "Open with"** for 65+ file types, and disk-backed image attachments (`typegrid-media://`).
+Version **1.0.8** brings a full-width **Upper Navigation Bar**, a centered dark **Dynamic Island**, **Multi-Note Tabs & Side-by-Side Split View (`Ctrl+\`)**, **Always-on-Top Desktop Pin (`Alt+P`)**, **Windows Explorer "Open with"** for 65+ file types, and a **completely redesigned, crash-safe Android 1.0.8 APK** with native Storage Access Framework export, file picker, Share sheet, and adaptive status/navigation bars.
 
 ---
 
@@ -50,23 +50,19 @@ Version **1.0.8** introduces a full-width **Upper Navigation Bar**, a centered d
 | **`TypeGrid-1.0.8.0.msix`** | Store Package | x64 | MSIX package for Windows 10/11 | [Direct Download](https://github.com/sadiqtbh/TypeGrid/releases/download/v1.0.8/TypeGrid-1.0.8.0.msix) |
 | **Microsoft Store** | Store App | x64 | Official certified package from the Microsoft Store | [Get from Microsoft](https://apps.microsoft.com/detail/9p2304400d54?hl=en-US&gl=BZ) |
 
-### 🍎 macOS
-| Package | Architecture | Description | Link |
-| :--- | :---: | :--- | :--- |
-| **macOS Apple Silicon** | arm64 | Optimized for Apple M1, M2, M3, and M4 Macs | [Download](https://typegrid.site/api/public/downloads/TypeGrid-macOS-AppleSilicon-1.0.6.zip) |
-| **macOS Intel** | x64 | Compatible with Intel 64-bit Mac computers | [Download](https://typegrid.site/api/public/downloads/TypeGrid-macOS-Intel-1.0.6.zip) |
-
-### 🐧 Linux & 📱 Android
+### 📱 Android & 🍎 macOS & 🐧 Linux
 | Package | Platform | Description | Link |
 | :--- | :---: | :--- | :--- |
+| **`TypeGrid-1.0.8.apk`** | Android (8.0+) | **Signed v1.0.8 Release APK** (`versionCode 8`) — Redesigned edge-to-edge UI, native file picker, SAF export, Share & PDF print | [Direct Download](https://github.com/sadiqtbh/TypeGrid/releases/download/v1.0.8/TypeGrid-1.0.8.apk) |
+| **Android APK (APKPure)** | Android | Download via APKPure | [APKPure](https://apkpure.com/typegrid-%E2%80%94-minimal-notes/com.typegrid.notes) |
+| **macOS Apple Silicon** | arm64 | Optimized for Apple M1, M2, M3, and M4 Macs | [Download](https://typegrid.site/api/public/downloads/TypeGrid-macOS-AppleSilicon-1.0.6.zip) |
+| **macOS Intel** | x64 | Compatible with Intel 64-bit Mac computers | [Download](https://typegrid.site/api/public/downloads/TypeGrid-macOS-Intel-1.0.6.zip) |
 | **Linux Universal** | x64 | Portable archive (`.tar.gz`) for all Linux distros | [Download](https://typegrid.site/api/public/downloads/TypeGrid-Linux-x64-1.0.6.tar.gz) |
-| **Android APK (APKPure)** | Mobile | Download via APKPure | [APKPure](https://apkpure.com/typegrid-%E2%80%94-minimal-notes/com.typegrid.notes) |
-| **Android APK (Direct)** | Mobile | Direct package download | [typegrid.apk.com](https://typegrid.apk.com/) · [Website](https://typegrid.site/api/public/downloads/TypeGrid-Android-1.0.0.apk) |
 
 ### 📦 Source, Checksums & Media Kit
 | File | Type | Description | Link |
 | :--- | :---: | :--- | :--- |
-| **`TypeGrid-1.0.8-Source.zip`** | Source Tree | Complete Windows application source tree (`v1.0.8`) | [Download Source](https://github.com/sadiqtbh/TypeGrid/releases/download/v1.0.8/TypeGrid-1.0.8-Source.zip) |
+| **`TypeGrid-1.0.8-Source.zip`** | Source Tree | Complete Windows, Android & Web source tree (`v1.0.8`) | [Download Source](https://github.com/sadiqtbh/TypeGrid/releases/download/v1.0.8/TypeGrid-1.0.8-Source.zip) |
 | **`TypeGrid-1.0.8-Screenshots.zip`** | Media Kit | Full-resolution v1.0.8 screenshots & screen recording (`1280×780`) | [Download Screenshots](https://github.com/sadiqtbh/TypeGrid/releases/download/v1.0.8/TypeGrid-1.0.8-Screenshots.zip) |
 | **`SHA256SUMS-1.0.8.txt`** | Checksums | SHA-256 verification hashes for all v1.0.8 assets | [Download Checksums](https://github.com/sadiqtbh/TypeGrid/releases/download/v1.0.8/SHA256SUMS-1.0.8.txt) |
 
@@ -115,9 +111,8 @@ Version **1.0.8** introduces a full-width **Upper Navigation Bar**, a centered d
 - 💊 **Centered Dark Dynamic Island**: Mathematically centered timestamp pill in the titlebar showing live creation and local autosave timestamps.
 - ◫ **Multi-Note Tabs & Side-by-Side Split View (`Ctrl+\`)**: Open multiple notes as tabs (`Ctrl+N`) and edit two notes side by side with swap (`⇄`), note picker, and per-pane tools & status metrics.
 - 📌 **Always-on-Top Desktop Pin (`Alt+P`)**: Keep TypeGrid pinned above all other windows and tabs on your desktop until unpinned.
+- 📱 **Redesigned Stable Android 1.0.8**: Edge-to-edge mobile UI, scrollable single-row navigation & formatting toolbars, native Android file chooser, SAF file export (`.txt`/`.docx`/`.pdf`), Share sheet, adaptive system bars, `onPause` autosave flush, and crash-safe WebView recovery.
 - 📂 **Windows Explorer "Open with" & 65+ Formats**: Open and save `.txt`, `.md`, `.json`, `.csv`, `.log`, `.ini`, `.env`, `.py`, `.js`, `.html`, and extensionless files with preserved `CRLF`/`LF` line endings and encoding.
-- 🔤 **22 Included Typography Fonts & Tools**: Offline custom font import (`.ttf`, `.otf`, `.woff`, `.woff2`), Find & Replace (`Ctrl+F`/`Ctrl+H`), Go to Line (`Ctrl+G`), `Tools ▾` (Date/Time `F5`, Duplicate Line `Ctrl+D`, Sort, Trim, Case transforms), and interactive Zoom/Status Bar.
-- 📤 **One-Click Export**: Export directly to original text format, PDF, or Word (`.docx`).
 - 🔒 **100% Offline & Free Forever**: Zero accounts, zero tracking, zero ads, and zero cloud telemetry.
 
 ---
