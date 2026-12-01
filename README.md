@@ -1,4 +1,4 @@
-# TypeGrid 1.0.8 — Official Release (Windows, macOS, Linux, Android)
+# TypeGrid 1.0.9 — Official Release (Windows, macOS, Linux, Android)
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/sadiqtbh/TypeGrid/main/assets/branding/app-icon.png" alt="TypeGrid Icon" width="130" height="130" />
@@ -22,16 +22,14 @@
 
 ## 🚀 Overview
 
-**TypeGrid 1.0.8** is a minimalist, Notepad-speed note-taking and plain-text editor crafted for pure writing flow across Desktop and Android. It eliminates all friction between thought and page: no accounts, no sync delays, no cloud subscriptions, and zero heavy overlays.
-
-Version **1.0.8** brings a full-width **Upper Navigation Bar**, a centered dark **Dynamic Island**, **Multi-Note Tabs & Side-by-Side Split View (`Ctrl+\`)**, **Always-on-Top Desktop Pin (`Alt+P`)**, **Windows Explorer "Open with"** for 65+ file types, and a **completely redesigned, crash-safe Android 1.0.8 APK** with native Storage Access Framework export, file picker, Share sheet, and adaptive status/navigation bars.
+**TypeGrid 1.0.9** delivers the brand-new transparent TypeGrid icon across all platforms, compact floating sticky-note resizing (`340×280` minimum window size) for Always-on-Top (`Alt+P`) workflows, a full-width **Upper Navigation Bar**, centered dark **Dynamic Island**, **Multi-Note Tabs & Side-by-Side Split View (`Ctrl+\`)**, **Windows Explorer "Open with"** for 65+ file types, and a **redesigned, crash-safe Android 1.0.9 APK**.
 
 ---
 
-## 🎬 Live Screen Recording (v1.0.8)
+## 🎬 Live Screen Recording
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sadiqtbh/TypeGrid/main/assets/screenshots-1.0.8/typegrid-1.0.8-demo.gif" alt="TypeGrid 1.0.8 Live Screen Recording" width="800" />
+  <img src="https://raw.githubusercontent.com/sadiqtbh/TypeGrid/main/assets/screenshots-1.0.8/typegrid-1.0.8-demo.gif" alt="TypeGrid Live Screen Recording" width="800" />
 </p>
 
 ---
@@ -44,16 +42,16 @@ Version **1.0.8** brings a full-width **Upper Navigation Bar**, a centered dark 
 ### 🪟 Windows
 | Package | Type | Architecture | Description | Link |
 | :--- | :---: | :---: | :--- | :--- |
-| **`TypeGrid-1.0.8.msi`** | Installer | x64 | **Standard Windows MSI Installer** (recommended) | [Direct Download](https://github.com/sadiqtbh/TypeGrid/releases/download/v1.0.8/TypeGrid-1.0.8.msi) |
-| **`TypeGrid-Setup-1.0.8.exe`** | Installer | x64 | **Windows NSIS Setup Installer** | [Direct Download](https://github.com/sadiqtbh/TypeGrid/releases/download/v1.0.8/TypeGrid-Setup-1.0.8.exe) |
-| **`TypeGrid-Portable-1.0.8.exe`** | Portable | x64 | Standalone executable; runs directly with zero install | [Direct Download](https://github.com/sadiqtbh/TypeGrid/releases/download/v1.0.8/TypeGrid-Portable-1.0.8.exe) |
-| **`TypeGrid-1.0.8.0.msix`** | Store Package | x64 | MSIX package for Windows 10/11 | [Direct Download](https://github.com/sadiqtbh/TypeGrid/releases/download/v1.0.8/TypeGrid-1.0.8.0.msix) |
+| **`TypeGrid-1.0.9.msi`** | Installer | x64 | **Standard Windows MSI Installer** (recommended) | [Direct Download](https://github.com/sadiqtbh/TypeGrid/releases/download/v1.0.9/TypeGrid-1.0.9.msi) |
+| **`TypeGrid-Setup-1.0.9.exe`** | Installer | x64 | **Windows NSIS Setup Installer** | [Direct Download](https://github.com/sadiqtbh/TypeGrid/releases/download/v1.0.9/TypeGrid-Setup-1.0.9.exe) |
+| **`TypeGrid-Portable-1.0.9.exe`** | Portable | x64 | Standalone executable; runs directly with zero install | [Direct Download](https://github.com/sadiqtbh/TypeGrid/releases/download/v1.0.9/TypeGrid-Portable-1.0.9.exe) |
+| **`TypeGrid-1.0.9.0.msix`** | Store Package | x64 | MSIX package for Windows 10/11 | [Direct Download](https://github.com/sadiqtbh/TypeGrid/releases/download/v1.0.9/TypeGrid-1.0.9.0.msix) |
 | **Microsoft Store** | Store App | x64 | Official certified package from the Microsoft Store | [Get from Microsoft](https://apps.microsoft.com/detail/9p2304400d54?hl=en-US&gl=BZ) |
 
 ### 📱 Android & 🍎 macOS & 🐧 Linux
 | Package | Platform | Description | Link |
 | :--- | :---: | :--- | :--- |
-| **`TypeGrid-1.0.8.apk`** | Android (8.0+) | **Signed v1.0.8 Release APK** (`versionCode 8`) — Redesigned edge-to-edge UI, native file picker, SAF export, Share & PDF print | [Direct Download](https://github.com/sadiqtbh/TypeGrid/releases/download/v1.0.8/TypeGrid-1.0.8.apk) |
+| **`TypeGrid-1.0.9.apk`** | Android (8.0+) | **Signed v1.0.9 Release APK** (`versionCode 9`) — New icon, edge-to-edge UI, native file picker, SAF export, Share & PDF print | [Direct Download](https://github.com/sadiqtbh/TypeGrid/releases/download/v1.0.9/TypeGrid-1.0.9.apk) |
 | **Android APK (APKPure)** | Android | Download via APKPure | [APKPure](https://apkpure.com/typegrid-%E2%80%94-minimal-notes/com.typegrid.notes) |
 | **macOS Apple Silicon** | arm64 | Optimized for Apple M1, M2, M3, and M4 Macs | [Download](https://typegrid.site/api/public/downloads/TypeGrid-macOS-AppleSilicon-1.0.6.zip) |
 | **macOS Intel** | x64 | Compatible with Intel 64-bit Mac computers | [Download](https://typegrid.site/api/public/downloads/TypeGrid-macOS-Intel-1.0.6.zip) |
@@ -62,17 +60,17 @@ Version **1.0.8** brings a full-width **Upper Navigation Bar**, a centered dark 
 ### 📦 Source, Checksums & Media Kit
 | File | Type | Description | Link |
 | :--- | :---: | :--- | :--- |
-| **`TypeGrid-1.0.8-Source.zip`** | Source Tree | Complete Windows, Android & Web source tree (`v1.0.8`) | [Download Source](https://github.com/sadiqtbh/TypeGrid/releases/download/v1.0.8/TypeGrid-1.0.8-Source.zip) |
-| **`TypeGrid-1.0.8-Screenshots.zip`** | Media Kit | Full-resolution v1.0.8 screenshots & screen recording (`1280×780`) | [Download Screenshots](https://github.com/sadiqtbh/TypeGrid/releases/download/v1.0.8/TypeGrid-1.0.8-Screenshots.zip) |
-| **`SHA256SUMS-1.0.8.txt`** | Checksums | SHA-256 verification hashes for all v1.0.8 assets | [Download Checksums](https://github.com/sadiqtbh/TypeGrid/releases/download/v1.0.8/SHA256SUMS-1.0.8.txt) |
+| **`TypeGrid-1.0.9-Source.zip`** | Source Tree | Complete Windows, Android & Web source tree (`v1.0.9`) | [Download Source](https://github.com/sadiqtbh/TypeGrid/releases/download/v1.0.9/TypeGrid-1.0.9-Source.zip) |
+| **`TypeGrid-1.0.8-Screenshots.zip`** | Media Kit | Full-resolution screenshots & screen recording (`1280×780`) | [Download Screenshots](https://github.com/sadiqtbh/TypeGrid/releases/download/v1.0.9/TypeGrid-1.0.8-Screenshots.zip) |
+| **`SHA256SUMS-1.0.9.txt`** | Checksums | SHA-256 verification hashes for all v1.0.9 assets | [Download Checksums](https://github.com/sadiqtbh/TypeGrid/releases/download/v1.0.9/SHA256SUMS-1.0.9.txt) |
 
 ---
 
-## 📸 Visual Tour — TypeGrid 1.0.8
+## 📸 Visual Tour
 
 ### 1. Upper Navigation Bar, Multi-Note Tabs & Centered Dynamic Island
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sadiqtbh/TypeGrid/main/assets/screenshots-1.0.8/01-editor-light.png" alt="TypeGrid 1.0.8 Editor Light" width="800" />
+  <img src="https://raw.githubusercontent.com/sadiqtbh/TypeGrid/main/assets/screenshots-1.0.8/01-editor-light.png" alt="TypeGrid Editor Light" width="800" />
 </p>
 
 ### 2. Side-by-Side Split View (`Ctrl+\`) & Always-on-Top Pin (`Alt+P`)
@@ -104,15 +102,14 @@ Version **1.0.8** brings a full-width **Upper Navigation Bar**, a centered dark 
 
 ---
 
-## ⚡ Key Highlights & What's New in 1.0.8
+## ⚡ Key Highlights & What's New in 1.0.9
 
-- ⚡ **Notepad-Grade Speed & Disk-Backed Media**: Instant startup and zero-lag typing using native text controls, zero blur overlays, serialized async autosave, and `typegrid-media://` disk attachments.
-- 🧭 **Upper Navigation Bar**: Full-width workspace (`New Note`, `Open`, `All Notes`, `Pinned`, `Categories ▾`, `Trash`, `Search`, `Settings`, `About`) with zero Minimal Mode (`Ctrl+B`) blank-screen issues.
-- 💊 **Centered Dark Dynamic Island**: Mathematically centered timestamp pill in the titlebar showing live creation and local autosave timestamps.
-- ◫ **Multi-Note Tabs & Side-by-Side Split View (`Ctrl+\`)**: Open multiple notes as tabs (`Ctrl+N`) and edit two notes side by side with swap (`⇄`), note picker, and per-pane tools & status metrics.
+- 🎨 **New Transparent TypeGrid Icon**: Updated across Windows `.exe`/`.msi`/portable/MSIX, Android mipmaps, web bundle, and Store artwork.
+- 🪟 **Compact Sticky-Note Window (`340×280`)**: Resize down to a comfortable floating mini-window with responsive scrollable topbar/toolbar.
 - 📌 **Always-on-Top Desktop Pin (`Alt+P`)**: Keep TypeGrid pinned above all other windows and tabs on your desktop until unpinned.
-- 📱 **Redesigned Stable Android 1.0.8**: Edge-to-edge mobile UI, scrollable single-row navigation & formatting toolbars, native Android file chooser, SAF file export (`.txt`/`.docx`/`.pdf`), Share sheet, adaptive system bars, `onPause` autosave flush, and crash-safe WebView recovery.
-- 📂 **Windows Explorer "Open with" & 65+ Formats**: Open and save `.txt`, `.md`, `.json`, `.csv`, `.log`, `.ini`, `.env`, `.py`, `.js`, `.html`, and extensionless files with preserved `CRLF`/`LF` line endings and encoding.
+- ◫ **Multi-Note Tabs & Side-by-Side Split View (`Ctrl+\`)**: Open multiple tabs (`Ctrl+N`) and edit two notes side by side with swap (`⇄`), note picker, and per-pane tools & status metrics.
+- 🧭 **Upper Navigation Bar & Centered Dark Dynamic Island**: Full-width workspace (`New Note`, `Open`, `All Notes`, `Pinned`, `Categories ▾`, `Trash`, `Search`, `Settings`, `About`) with live autosave timestamps.
+- 📱 **Redesigned Stable Android 1.0.9**: Edge-to-edge mobile UI, scrollable single-row navigation & formatting toolbars, native file chooser, SAF export, Share sheet, and adaptive system bars.
 - 🔒 **100% Offline & Free Forever**: Zero accounts, zero tracking, zero ads, and zero cloud telemetry.
 
 ---
