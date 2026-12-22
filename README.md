@@ -26,9 +26,9 @@ Losing notes to save dialogs and cloud accounts? TypeGrid is free, local-only, a
 
 ## Features
 
-### 1. Keystroke autosave
+### 1. Keystroke autosave — never press Ctrl+S
 
-Every keystroke is saved, with the saved time shown.
+Every keystroke is committed to local storage instantly, with the saved time shown in the centered Dynamic Island. Close the app, restart the PC, lose power — there is no save dialog and no lost work, because your note was already saved as you typed.
 
 <div align="center">
 
@@ -36,19 +36,33 @@ Every keystroke is saved, with the saved time shown.
 
 </div>
 
-### 2. Split view
+### 2. Multi-note tabs and side-by-side split view
 
-Write and preview side by side.
+Open several notes in tabs (`Ctrl+N`) and edit two notes side by side with split view (`Ctrl+\`) — write in one pane, reference or preview in the other, swap panes, pick notes per pane, and see per-pane word counts and status.
 
 <div align="center">
 
-<img src="https://typegrid.site/assets/images/thumbs/02-ms-store-split-view.webp" alt="Split view" width="850" />
+<img src="https://raw.githubusercontent.com/sadiqtbh/TypeGrid/main/assets/screenshots-1.0.8/02-split-side-by-side.png" alt="Split view" width="850" />
 
 </div>
 
-### 3. Dark mode
+### 3. Always-on-Top pin and compact sticky-note window
 
-Easy on the eyes, day or night.
+Pin TypeGrid above every other window with `Alt+P` while you copy from the browser or another app, and shrink it down to a compact floating mini-window (340×280) that works like a sticky note on your desktop until you unpin it.
+
+### 4. Instant fuzzy search and a full notes library
+
+Find any sentence across thousands of notes in milliseconds — search filters note titles and contents together as you type. The full-width All Notes grid keeps your library visible with no sidebar clutter, alongside Pinned notes, Categories and Trash, all from the upper navigation bar.
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/sadiqtbh/TypeGrid/main/assets/screenshots-1.0.8/04-all-notes-grid.png" alt="All Notes grid" width="850" />
+
+</div>
+
+### 5. Dark mode and a clean formatting toolbar
+
+Light and dark themes that are easy on the eyes day or night, with a simple formatting toolbar — bold, italic, task checklists and more — plus live word and character counts while you write.
 
 <div align="center">
 
@@ -56,15 +70,27 @@ Easy on the eyes, day or night.
 
 </div>
 
-### 4. Your library, local-only
+### 6. Export anywhere — PDF, DOCX, Markdown and TXT
 
-Notes stay on your device — no accounts, no tracking, works offline. Export PDF, DOCX, Markdown and TXT.
+Own your words with zero vendor lock-in: one click exports a note to formatted PDF, a Word document (.docx), clean Markdown or plain UTF-8 text. On Android, export through the system file picker, the Share sheet, or print to PDF.
+
+### 7. Open files straight from Windows Explorer
+
+TypeGrid registers as an "Open with" app for 65+ file types, so text and Markdown files open directly in the editor from Explorer — and the Open button in the navigation bar does the same from inside the app.
+
+### 8. 100% offline and private by design
+
+Notes stay strictly on your device in local storage. No accounts, no sign-up, no tracking, no ads, no telemetry and no cloud — TypeGrid works completely offline and even the developer has no access to your notes.
 
 <div align="center">
 
 <img src="https://typegrid.site/assets/images/thumbs/04-ms-store-library.webp" alt="Your library, local-only" width="850" />
 
 </div>
+
+### 9. Fast, light and on every platform
+
+Cold launch in under a second, smooth on modest hardware, and the same quiet writing space everywhere: Windows 10 & 11 (installer, portable and Microsoft Store), Android (a tiny 3.2 MB APK), macOS (Apple Silicon and Intel), Linux, and the web/PWA at typegrid.site. 100% free, forever.
 
 ## Download
 
