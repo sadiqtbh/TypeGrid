@@ -1,0 +1,14 @@
+{
+  "name": "typegrid",
+  "productName": "TypeGrid",
+  "version": "1.0.9",
+  "description": "TypeGrid — Fast Autosaving Notes",
+  "main": "main.js",
+  "author": {
+    "name": "Yeasin Arafat Sadiq"
+  },
+  "license": "MIT",
+  "scripts": {
+    "start": "electron ."
+  }
+}

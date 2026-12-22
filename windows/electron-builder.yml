@@ -1,0 +1,65 @@
+appId: com.typegrid.notes
+productName: TypeGrid
+copyright: Copyright © 2026 Yeasin Arafat Sadiq
+
+directories:
+  output: dist
+  buildResources: assets
+
+files:
+  - main.js
+  - preload.js
+  - app/**/*
+  - '!app/index.html'
+  - assets/icon.ico
+  - assets/icon.png
+  - '!assets/*Logo*.png'
+  - '!assets/*Splash*.png'
+  - '!assets/1024.png'
+  - '!assets/2048.png'
+  - '!assets/4096.png'
+  - '!assets/StoreListing*'
+  - package.json
+
+asar: true
+asarUnpack:
+  - assets/icon.ico
+  - assets/icon.png
+
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+    - target: msi
+      arch:
+        - x64
+    - target: portable
+      arch:
+        - x64
+  icon: assets/icon.ico
+  legalTrademarks: TypeGrid
+  requestedExecutionLevel: asInvoker
+
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: always
+  createStartMenuShortcut: true
+  shortcutName: TypeGrid
+  artifactName: TypeGrid-Setup-1.0.9.exe
+
+msi:
+  artifactName: TypeGrid-1.0.9.msi
+  oneClick: false
+
+portable:
+  artifactName: TypeGrid-Portable-1.0.9.exe
+
+appx:
+  identityName: YeasinArafatSadiq.TypeGrid
+  publisher: CN=42683705-77A3-4926-B643-880FAE119BE9
+  publisherDisplayName: Yeasin Arafat Sadiq
+  applicationId: TypeGrid
+  backgroundColor: transparent
+  artifactName: TypeGrid-1.0.8.appx

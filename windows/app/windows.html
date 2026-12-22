@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: typegrid-media:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="author" content="Yeasin Arafat Sadiq">
+  <title>TypeGrid — Fast Autosaving Notes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="typegrid">
+    <div class="previewbar">
+      <div class="switch" aria-label="Platform">
+        <button class="active" data-platform="windows">Windows</button>
+        <button data-platform="android">Android</button>
+      </div>
+      <select class="screenpick" aria-label="Preview screen">
+        <option value="notes">All notes</option>
+        <option value="editor">Note editor</option>
+        <option value="welcome">Welcome</option>
+        <option value="search">Search</option>
+        <option value="trash">Trash</option>
+        <option value="settings">Settings</option>
+      </select>
+      <span class="caption">TypeGrid · Fast Autosaving Notes</span>
+    </div>
+
+    <div class="window">
+      <div class="titlebar">
+        <div class="titlebar-left">
+          <div class="titlebar-brand">
+            <img class="logo" src="logo.png" alt="TypeGrid logo">
+            <div class="brand-text">
+              <div class="brand">TypeGrid</div>
+              <div class="subtitle">Fast Autosaving Notes</div>
+            </div>
+          </div>
+          <div class="titlebar-doc" aria-live="polite" hidden>
+            <span class="titlebar-doc-sep" aria-hidden="true">/</span>
+            <span class="titlebar-doc-name"></span>
+          </div>
+        </div>
+        <div class="titlebar-island-slot"></div>
+        <div class="titlebar-right">
+          <div class="titlebar-tools">
+            <button class="titlebar-tool" data-action="toggle-always-on-top" aria-label="Pin App Always on Top (Alt+P)" aria-pressed="false" title="Pin App Always on Top — stay visible above other windows (Alt+P)">
+              <i data-tg-icon="pin"></i>
+            </button>
+            <button class="titlebar-tool focus-toggle" data-action="toggle-focus" aria-label="Minimal Editor Mode (Ctrl+B)" title="Minimal Editor Mode (Ctrl+B)">
+              <i data-tg-icon="panel-left"></i>
+            </button>
+            <button class="titlebar-tool" data-action="toggle-wrap" aria-label="Toggle Word Wrap (Ctrl+W)" title="Toggle Word Wrap (Ctrl+W)">
+              <i data-tg-icon="wrap"></i>
+            </button>
+            <button class="titlebar-tool" data-action="toggle-theme" aria-label="Toggle Theme (Ctrl+T)" title="Toggle Light / Dark mode (Ctrl+T)">
+              <span class="theme-icon" aria-hidden="true">◐</span>
+            </button>
+            <button class="titlebar-tool" data-action="show-shortcuts" aria-label="Keyboard Shortcuts (F1)" title="Keyboard Shortcuts (F1)">
+              <span style="font-weight:600;font-size:13px;" aria-hidden="true">?</span>
+            </button>
+          </div>
+          <div class="win-controls" aria-label="Windows window controls">
+            <button class="win-min" aria-label="Minimize" data-action="window-min"><span aria-hidden="true"></span></button>
+            <button class="win-max" aria-label="Maximize" data-action="window-max"><span aria-hidden="true"></span></button>
+            <button class="win-close" aria-label="Close" data-action="window-close"><span aria-hidden="true"></span></button>
+          </div>
+        </div>
+        <span class="androidtime" hidden>9:41</span>
+      </div>
+
+      <nav class="topbar" aria-label="Workspace navigation">
+        <button aria-label="New note" class="topbar-primary" data-action="new" title="New note (Ctrl+N)">
+          <i data-tg-icon="plus"></i>
+          <span class="nav-label">New Note</span>
+        </button>
+        <button aria-label="Open file" data-action="open-file" title="Open any file (Ctrl+O)">
+          <i data-tg-icon="folder"></i>
+          <span class="nav-label">Open</span>
+        </button>
+        <span class="topbar-sep" aria-hidden="true"></span>
+        <button aria-label="All notes" data-screen="notes" class="selected">
+          <i data-tg-icon="notebook-pen"></i>
+          <span class="nav-label">All Notes</span>
+        </button>
+        <button aria-label="Pinned notes" data-action="pinned">
+          <i data-tg-icon="pin"></i>
+          <span class="nav-label">Pinned</span>
+        </button>
+        <div class="topbar-cat-wrap">
+          <button type="button" data-action="toggle-cats" aria-haspopup="menu" aria-expanded="false">
+            <i data-tg-icon="folder-plus" aria-hidden="true"></i>
+            <span class="nav-label">Categories ▾</span>
+          </button>
+          <div class="topbar-cat-menu" hidden>
+            <div class="category-links"></div>
+            <div class="tg-tools-divider"></div>
+            <button type="button" data-action="create-category" aria-label="Create category">
+              <i data-tg-icon="folder-plus" aria-hidden="true"></i>
+              <span>+ New category</span>
+            </button>
+            <form class="category-form" hidden>
+              <input aria-label="Category name" placeholder="Category name" maxlength="40" required>
+              <div>
+                <button type="submit" class="category-save">Create</button>
+                <button type="button" data-action="cancel-category">Cancel</button>
+              </div>
+              <small class="category-error" role="alert"></small>
+            </form>
+          </div>
+        </div>
+        <button aria-label="Trash" data-screen="trash">
+          <i data-tg-icon="trash-2"></i>
+          <span class="nav-label">Trash</span>
+        </button>
+        <span class="spacer"></span>
+        <button aria-label="Search notes" data-screen="search" title="Search all notes">
+          <i data-tg-icon="search"></i>
+          <span class="nav-label">Search</span>
+        </button>
+        <button aria-label="Settings" data-screen="settings">
+          <i data-tg-icon="settings-2"></i>
+          <span class="nav-label">Settings</span>
+        </button>
+        <button aria-label="About TypeGrid" data-screen="about">
+          <i data-tg-icon="info-circle"></i>
+          <span class="nav-label">About</span>
+        </button>
+      </nav>
+
+      <div class="layout">
+        <div class="content" style="display:contents"></div>
+      </div>
+
+      <nav class="mobilebar" aria-label="Android navigation">
+        <button data-screen="notes"><i data-tg-icon="notebook-pen"></i>Notes</button>
+        <button data-screen="search"><i data-tg-icon="search"></i>Search</button>
+        <button data-action="new"><i data-tg-icon="plus"></i>New note</button>
+        <button data-screen="settings"><i data-tg-icon="settings-2"></i>Settings</button>
+      </nav>
+      <nav class="android-bottom-nav" aria-label="Mobile navigation">
+        <button type="button" data-screen="notes" aria-label="All Notes"><i data-tg-icon="notebook-pen" aria-hidden="true"></i><span>Notes</span></button>
+        <button type="button" data-action="pinned" aria-label="Pinned Notes"><i data-tg-icon="pin" aria-hidden="true"></i><span>Pinned</span></button>
+        <button type="button" class="abn-new" data-action="new" aria-label="New Note"><i data-tg-icon="plus" aria-hidden="true"></i><span>New</span></button>
+        <button type="button" data-screen="search" aria-label="Search"><i data-tg-icon="search" aria-hidden="true"></i><span>Search</span></button>
+        <button type="button" data-screen="settings" aria-label="Settings"><i data-tg-icon="settings-2" aria-hidden="true"></i><span>Settings</span></button>
+      </nav>
+    </div>
+
+    <!-- Hidden input for opening local files -->
+    <input type="file" id="tg-file-importer" accept="*/*,text/*" style="display:none;" aria-hidden="true">
+
+    <div class="toast" aria-live="polite"></div>
+    <div class="modal-layer" hidden></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
