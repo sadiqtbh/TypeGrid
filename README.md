@@ -44,6 +44,15 @@ Release builds need your own signing keystore — none is included in this repos
 
 Web/PWA: open `app-web/index.html` — a single self-contained offline file.
 
+## Official links
+
+- Official website: https://typegrid.site
+- Press kit: https://typegrid.site/presskit.html
+- App page: https://sadiqtbh.dev/apps/typegrid
+- Microsoft Store: https://apps.microsoft.com/detail/9p2304400d54
+- APK.com (Android): https://typegrid.apk.com
+- APKPure (Android): https://apkpure.com/typegrid/com.typegrid.notes
+
 ## Privacy
 No account. No subscription. Notes stay on your device.
 
