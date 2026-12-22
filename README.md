@@ -2,7 +2,6 @@
 
 **Losing notes to save dialogs and cloud accounts? Offline notes that autosave every keystroke — free, local-only, no account.**
 
-![TypeGrid demo](docs/demo.gif)
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE) [![Price: free](https://img.shields.io/badge/price-free-brightgreen)]()
 
