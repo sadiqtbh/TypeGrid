@@ -2,7 +2,7 @@
 
 <img src="https://typegrid.site/assets/images/typegrid-logo.webp" alt="TypeGrid icon" width="128" height="128" />
 
-# TypeGrid
+# [Open Source] TypeGrid
 
 **Offline notes that autosave every keystroke.**
 
