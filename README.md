@@ -2,7 +2,11 @@
 
 <img src="https://typegrid.site/assets/images/typegrid-logo.webp" alt="TypeGrid icon" width="128" height="128" />
 
-# [Open Source] TypeGrid
+# TypeGrid
+
+> [!IMPORTANT]
+> **🌟 100% Open Source & Free** — the full source code is public in this repo under the [MIT license](LICENSE). If it helps you, [⭐ star this repo](https://github.com/sadiqtbh/TypeGrid/stargazers) — it really helps other people find it.
+
 
 **Offline notes that autosave every keystroke.**
 
